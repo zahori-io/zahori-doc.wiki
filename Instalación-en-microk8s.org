@@ -16,14 +16,19 @@ Asignarle licencia: AGPLv3
 
 ** Método de instalación:
   Instalación de snap (comprueba si está incluído ya en tu distribución)
-  Instalar microk8s (instalar con snap)
 
-  Extras necesarios para microk8s: microk8s enable dns storage ingress
+  Instalar microk8s usando snap:
 
-  Instalar microk8s con:
   #+BEGIN_SRC sh
     sudo snap install microk8s --classic --channel=1.20.2  (actual "stable")
   #+END_SRC
+
+  Extras necesarios para microk8s:
+  #+BEGIN_SRC sh
+    microk8s enable dns storage ingress
+  #+END_SRC
+
+
 
   Obtener versiones disponibles con:
   #+BEGIN_SRC sh
