@@ -4,4 +4,4 @@ Bienvenido a la Página de Inicio de la documentación de Zahorí
  * [[https://github.com/zahori-io/zahori-doc/wiki/Instalaci%C3%B3n-en-microk8s#instalaci%C3%B3n-en-microk8s][Instalación en microk8s]]
    * Ver documentación de [[https://microk8s.io/docs][microk8s]]
  * Instalación usando Docker Compose (TODO)
-   * Ver documentación de [[https://docs.docker.com/compose/][Docker Compose]]
+   * Ver documentación de [[https://docs.docker.com/compose/install/][Docker Compose]]
