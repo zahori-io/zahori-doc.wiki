@@ -1,5 +1,5 @@
 Bienvenido a la Página de Inicio de la documentación de Zahorí
 
 * Métodos de Instalación
-** [[https://github.com/zahori-io/zahori-doc/wiki/Instalaci%C3%B3n-en-microk8s#instalaci%C3%B3n-en-microk8s][Instalación usando microk8s]]
+** [[https://github.com/zahori-io/zahori-doc/wiki/Instalaci%C3%B3n-en-microk8s#instalaci%C3%B3n-en-microk8s][Instalación]] usando [[https://microk8s.io/docs][microk8s]]
 ** Instalación usando Docker Compose
