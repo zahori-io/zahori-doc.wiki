@@ -7,21 +7,28 @@ Gestionaremos la documentación en un proyecto independiente al del código.
 Asignarle licencia: AGPLv3
 
 ** Sistemas Operativos:
- Lista de distribuciones: las listadas [[https://snapcraft.io/docs/installing-snapd?_ga=2.73412432.392863214.1614765773-751069828.1605013534][aquí]]
 
- SO recomendado: Ubuntu 20.04 LTS
+ * SO recomendado:
+   Ubuntu 20.04 LTS
+ * Lista de distribuciones alternativas sugeridas:
+   En principio debería funcionar con todas las listadas [[https://snapcraft.io/docs/installing-snapd?_ga=2.73412432.392863214.1614765773-751069828.1605013534][aquí]]
+
 
 ** Método de instalación:
+  Instalación de snap (comprueba si está incluído ya en tu distribución)
+  Instalar microk8s (instalar con snap)
 
-  Sobre microk8s (instalado con snap)
-
-  Extras necesarios para microk8s:     microk8s enable dns storage ingress
+  Extras necesarios para microk8s: microk8s enable dns storage ingress
 
   Instalar microk8s con:
+  #+BEGIN_SRC sh
     sudo snap install microk8s --classic --channel=1.20.2  (actual "stable")
+  #+END_SRC
 
   Obtener versiones disponibles con:
+  #+BEGIN_SRC sh
     snap info microk8s
+  #+END_SRC
 
   Incluir los pasos documentados para instalación de microk8s:
     - incluir de https://microk8s.io/docs
