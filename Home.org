@@ -1,1 +1,5 @@
-Bienvenido a la Home
+Bienvenido a la Página de Inicio de la documentación de Zahorí
+
+* Métodos de Instalación
+** Instalación usando microk8s
+** Instalación usando Docker Compose
