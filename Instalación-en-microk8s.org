@@ -20,7 +20,7 @@ Asignarle licencia: AGPLv3
   Instalar microk8s usando snap:
 
   #+BEGIN_SRC sh
-    sudo snap install microk8s --classic --channel=1.20.2  (actual "stable")
+    sudo snap install microk8s --classic --channel=1.20/stable  (actual "stable")
   #+END_SRC
 
   Extras necesarios para microk8s:
