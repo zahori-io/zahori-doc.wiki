@@ -26,6 +26,10 @@ PENDIENTE. Añadiremos pruebas de rendimiento con esta configuración
 
 * Configuración Recomendable
 
+Por configuración recomendable entenderemos aquella que mejore la configuración mínima y que permita realizar un mayor número de pruebas con mejor rendimiento.
+
+Realmente la situación recomendable dependerá más de cada escenario de automatización (número de casos a ejecutar, tipo de procesos ejecutados en el servidor de automatización, etc.), pero queremos mostrar esta configuración superior a la mínima y dar una medida de rendimiento superior a la mínima.
+
 ** Pruebas de Rendimiento
 
 PENDIENTE. Añadiremos pruebas de rendimiento con esta configuración
