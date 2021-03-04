@@ -14,7 +14,7 @@
   * Certificado SSL si se desea acceso seguro a zahorí por https.
   * Datos de Configuración de Dns de Sitel para acceso a máquinas internas por urls amigables.
   * Puertos abiertos entrada 80, 8080, 443, 8443 y 22.
-  * Puertos abiertos destino 80, 8080, 443 y 8443.
+  * Puertos abiertos destino 80, 443 y cualquier otro que necesites en función del flujo de automatización a ejecutar
     * Aplicaciones a Instalar entorno de Test:
       * microk8s
       * Zahorí
