@@ -1,7 +1,7 @@
 Bienvenido a la Página de Inicio de la documentación de Zahorí
 
 * Requerimientos
- * [[https://github.com/zahori-io/zahori-doc/wiki/Requerimientos][Mínimos]]
+ * [[https://github.com/zahori-io/zahori-doc/wiki/Requerimientos#configuraci%C3%B3n-m%C3%ADnima][Mínimos]]
  * [[https://github.com/zahori-io/zahori-doc/wiki/Requerimientos#pruebas-de-rendimiento][Recomendable]]
 
 * Métodos de Instalación
