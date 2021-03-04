@@ -1,0 +1,31 @@
+* Requerimientos 
+
+** Configuración Mínima
+
+  * 8GB de RAM
+  * 4 CPUs
+  * Ubuntu 20.04 LTS 60GB HDD
+    * Particionamiento por defecto
+  * Conexión a Internet con acceso a:
+    * [[https://index.docker.io/v1][Docker Hub]]
+    * [[https://snapcraft.io/store][Ubuntu Store]]. Requerido para instalar aplicaciones con snapd
+    * http://es.archive.ubuntu.com/ubuntu
+    * Repositorios de Ubuntu
+  * Certificado SSL si se desea acceso seguro a zahorí por https.
+  * Datos de Configuración de Dns de Sitel para acceso a máquinas internas por urls amigables.
+  * Puertos abiertos entrada 80, 8080, 443, 8443 y 22.
+  * Puertos abiertos destino 80, 8080, 443 y 8443.
+    * Aplicaciones a Instalar entorno de Test:
+      * microk8s
+      * Zahorí
+
+** Pruebas de Rendimiento
+
+PENDIENTE. Añadiremos pruebas de rendimiento con esta configuración
+
+
+* Configuración Recomendable
+
+** Pruebas de Rendimiento
+
+PENDIENTE. Añadiremos pruebas de rendimiento con esta configuración
