@@ -13,4 +13,4 @@ Bienvenido a la Página de Inicio de la documentación de Zahorí
    * [[Documentación de usuario del Frontal][Documentación de usuario del Frontal]] (En elaboración)
 * Instalación
    * [[https://github.com/zahori-io/zahori-doc/wiki/Instalaci%C3%B3n-del-proyecto-de-prueba-en-Mac-Os-X][Instalación en Mac Os X]] (eng)
-
+   * [[https://github.com/zahori-io/zahori-process/blob/master/README.md][Instalación en Linux]]
