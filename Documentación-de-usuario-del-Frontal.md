@@ -1,7 +1,7 @@
 ### [Login](Login)
 ### [Dashboard](Dashboard)
 ### [Menú](Menú)
-### Notificaciones
+### [Notificaciones](Notificaciones)
 ### Administración
 ### Últimas Ejecuciones
 ### Parametrización de Casos
