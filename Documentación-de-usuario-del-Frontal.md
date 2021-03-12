@@ -1,5 +1,5 @@
 ### [Login](Login)
-### [Home](Home)
+### [Dashboard](Dashboard)
 ### ¿Cómo utilizar el menú superior?
 ### Notificaciones
 ### Administración
