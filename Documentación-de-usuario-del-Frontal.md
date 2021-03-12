@@ -1,6 +1,6 @@
 ### [Login](Login)
 ### [Dashboard](Dashboard)
-### ¿Cómo utilizar el menú superior?
+### [Menú](Menú)
 ### Notificaciones
 ### Administración
 ### Últimas Ejecuciones
