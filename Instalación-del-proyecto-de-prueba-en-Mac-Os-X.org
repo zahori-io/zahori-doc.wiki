@@ -60,4 +60,4 @@ zahori-server_1  | 2021-03-12 13:36:18.154  INFO com.netflix.discovery.Discovery
 
 And now the server is ready to connect. Visit:
 
-[http://localhost:9090]
+[[http://localhost:9090]]
