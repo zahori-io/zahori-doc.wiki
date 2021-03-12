@@ -1,0 +1,63 @@
+* Quick install on Mac Os X
+
+This is a quick installation which will allow you to have a running environment with some
+included tests, ready to run.
+
+Run the next code:
+
+#+BEGIN_SRC shell
+brew install docker docker-compose
+brew install --cask docker docker-compose
+brew service start docker-machine
+docker --version    #docker CLI version
+git clone https://github.com/zahori-io/zahori-process
+cd zahori-process/server
+#+END_SRC
+
+Now start the Docker server (via Launchpad menu in your Mac)
+
+Run the next commands to start the installation of pending components and start the image.
+
+Depending on your Interneet speed it can take up to 10-15 minutes, so time to have a coffee :).
+
+#+BEGIN_SRC shell
+
+docker version      #docker daemon version
+./start_server.sh
+#+END_SRC
+
+Once the download finishes it will start the image and you'll get the next output on the screen:
+
+#+BEGIN_SRC log
+zahori-server_1  |   ____  _   _  _  ___  ___ ___
+zahori-server_1  |  |_  / /_\ | || |/ _ \| _ \_ _|
+zahori-server_1  |   / / / _ \| __ | (_) |   /| |
+zahori-server_1  |  /___/_/ \_\_||_|\___/|_|_\___|
+zahori-server_1  |  Server
+zahori-server_1  |
+zahori-server_1  | 2021-03-12 13:35:23.907  INFO io.zahori.server.ZahoriServerApp          Starting ZahoriServerApp v0.1.0-SNAPSHOT using Java 11.0.10 on 5cef4d6f4819 with PID 1 (/usr/app/app.jar started by root in /usr/app)
+zahori-server_1  | 2021-03-12 13:35:23.915 DEBUG io.zahori.server.ZahoriServerApp          Running with Spring Boot v2.4.2, Spring v5.3.3
+zahori-server_1  | 2021-03-12 13:35:23.917  INFO io.zahori.server.ZahoriServerApp          No active profile set, falling back to default profiles: default
+eureka-server_1  | 2021-03-12 13:35:27.109  INFO 1 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=ea8de3bf-79d4-36de-96a9-0efa66c56d08
+eureka-server_1  | 2021-03-12 13:35:28.061  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8761 (http)
+eureka-server_1  | 2021-03-12 13:35:28.091  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+
+...
+
+ahori-server_1  | 2021-03-12 13:35:48.356  INFO boot.web.embedded.tomcat.TomcatWebServer  Tomcat started on port(s): 9090 (http) with context path ''
+zahori-server_1  | 2021-03-12 13:35:48.362  INFO ceregistry.EurekaAutoServiceRegistration  Updating port to 9090
+zahori-server_1  | 2021-03-12 13:35:48.428  INFO io.zahori.server.ZahoriServerApp          Started ZahoriServerApp in 28.026 seconds (JVM running for 31.341)
+zahori-server_1  | 2021-03-12 13:35:48.575  INFO com.netflix.discovery.DiscoveryClient     DiscoveryClient_SERVER/5cef4d6f4819:server:9090 - registration status: 204
+zahori-server_1  | 2021-03-12 13:36:18.133  INFO com.netflix.discovery.DiscoveryClient     Disable delta property : false
+zahori-server_1  | 2021-03-12 13:36:18.134  INFO com.netflix.discovery.DiscoveryClient     Single vip registry refresh property : null
+zahori-server_1  | 2021-03-12 13:36:18.134  INFO com.netflix.discovery.DiscoveryClient     Force full registry fetch : false
+zahori-server_1  | 2021-03-12 13:36:18.134  INFO com.netflix.discovery.DiscoveryClient     Application is null : false
+zahori-server_1  | 2021-03-12 13:36:18.134  INFO com.netflix.discovery.DiscoveryClient     Registered Applications size is zero : true
+zahori-server_1  | 2021-03-12 13:36:18.134  INFO com.netflix.discovery.DiscoveryClient     Application version is -1: false
+zahori-server_1  | 2021-03-12 13:36:18.134  INFO com.netflix.discovery.DiscoveryClient     Getting all instance registry info from the eureka server
+zahori-server_1  | 2021-03-12 13:36:18.154  INFO com.netflix.discovery.DiscoveryClient     The response status is 200
+#+END_SRC
+
+And now the server is ready to connect. Visit:
+
+[http://localhost:9090]
