@@ -1,6 +1,4 @@
-* Guía de instalación en Mac OS X de los requisitos mínimos de Zahorí
-
-This is a quick installation which will allow you to have a running environment with some
+This is a quick installation guide which will allow you to have a running environment with some
 included tests, ready to run.
 
 Run the next code:
