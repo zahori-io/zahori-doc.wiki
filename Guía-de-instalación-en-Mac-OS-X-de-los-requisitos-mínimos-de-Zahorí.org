@@ -1,6 +1,18 @@
+** Introduction
+
 This is a quick installation guide which will allow you to have a running environment with some
 included tests, ready to run.
 
+To install it you need the [[https://brew.sh/][brew]] package manager.
+
+** To install brew
+IMPORTANT: Please brew site to check compatibilities or issues if you have other package manager installed
+
+#+BEGIN_SRC shell
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+#+END_SRC
+
+** Install the requirements using brew
 Run the next code:
 
 #+BEGIN_SRC shell
@@ -13,6 +25,8 @@ cd zahori-process/server
 #+END_SRC
 
 Now start the Docker server (via Launchpad menu in your Mac)
+
+** Install Zahori
 
 Run the next commands to start the installation of pending components and start the image.
 
@@ -56,6 +70,10 @@ zahori-server_1  | 2021-03-12 13:36:18.134  INFO com.netflix.discovery.Discovery
 zahori-server_1  | 2021-03-12 13:36:18.154  INFO com.netflix.discovery.DiscoveryClient     The response status is 200
 #+END_SRC
 
-And now the server is ready to connect. Visit:
+And now the server is ready to connect.
+
+** Start using Zahori
+
+Visit:
 
 [[http://localhost:9090]]
