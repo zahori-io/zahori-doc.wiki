@@ -6,7 +6,7 @@ included tests, ready to run.
 To install it you need the [[https://brew.sh/][brew]] package manager.
 
 ** To install brew
-IMPORTANT: Please brew site to check compatibilities or issues if you have other package manager installed
+IMPORTANT: Please visit the brew site to check compatibilities or issues if you have other package manager installed
 
 #+BEGIN_SRC shell
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
