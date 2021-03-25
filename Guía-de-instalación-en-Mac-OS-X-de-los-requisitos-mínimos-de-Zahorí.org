@@ -1,6 +1,6 @@
 ** Introduction
 
-This is a quick installation guide which will allow you to install the prerequisites and have a running Zahori environment with some
+This is a quick installation guide which will allow you to install the prerequisites and a Zahori environment with some
 included tests, ready to run.
 
 To install it you need the [[https://brew.sh/][brew]] package manager.
