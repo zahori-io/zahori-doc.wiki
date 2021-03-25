@@ -7,7 +7,7 @@ Bienvenido a la Página de Inicio de la documentación de Zahorí
    * [[Documentación de usuario del Frontal][Documentación de usuario del Frontal]] (En elaboración)
 * Instalación
    * [[https://github.com/zahori-io/zahori-process/blob/master/README.md][Instalación en Linux]]
-   * [[https://github.com/zahori-io/zahori-doc/wiki/Instalaci%C3%B3n-del-proyecto-de-prueba-en-Mac-Os-X][Instalación en Mac Os X]] (eng)
+   * [[https://github.com/zahori-io/zahori-doc/wiki/Gu%C3%ADa-de-instalaci%C3%B3n-en-Mac-OS-X-de-los-requisitos-m%C3%ADnimos-de-Zahor%C3%AD][Instalación en Mac Os]] (eng)
 * Otros Métodos de Instalación
  * [[https://github.com/zahori-io/zahori-doc/wiki/Instalaci%C3%B3n-en-microk8s#instalaci%C3%B3n-en-microk8s][Instalación en microk8s]]
    * Ver documentación de [[https://microk8s.io/docs][microk8s]]
