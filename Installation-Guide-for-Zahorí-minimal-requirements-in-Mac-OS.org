@@ -1,3 +1,25 @@
+#+TOC: headlines 1
+
+
+** Table of Contents
+ * Introduction
+ * To install brew
+ * Install the requirements using brew
+ * Install and run the example project
+
+** Required Versions:
+
+#+NAME: Required Versions
+| Software       | Version |
+|----------------+---------|
+| Homebrew       |  3.0.11 |
+| Git            |  2.24.3 |
+| Maven          |   3.6.3 |
+| Java JDK       |  11.0.9 |
+| Docker         | 20.10.5 |
+| docker-desktop |   3.2.2 |
+
+
 ** Introduction
 
 This is a quick installation guide which will allow you to install the prerequisites and a Zahori environment with some
