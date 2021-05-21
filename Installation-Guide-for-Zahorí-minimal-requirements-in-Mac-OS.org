@@ -45,4 +45,4 @@ docker --version    #docker CLI version
 #+END_SRC shell
 
 ** Install and run the example project
-Now you're ready to continue installing and running the example project here: https://github.com/zahori-io/zahori-doc#2-descarga-el-proceso-de-ejemplo
+Now you're ready to continue installing and running the example project here: [[https://github.com/zahori-io/zahori-doc#2-descarga-el-proceso-de-ejemplo]]
