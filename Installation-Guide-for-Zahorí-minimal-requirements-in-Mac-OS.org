@@ -15,7 +15,7 @@
 | Homebrew       |  3.0.11 |
 | Git            |  2.24.3 |
 | Maven          |   3.6.3 |
-| Java JDK       |  11.0.9 |
+| Java JDK       |      17 |
 | Docker         | 20.10.5 |
 | docker-desktop |   3.2.2 |
 
